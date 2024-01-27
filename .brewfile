@@ -1,0 +1,15 @@
+# cask_args appdir: '~/Applications', require_sha: true
+
+brew 'neovim'
+brew 'lazydocker'     # Full Docker management app
+brew 'lazygit'        # Full Git management app
+brew 'ripgrep'        # Searching within files (better grep)
+brew 'fish'
+brew 'fisher'
+brew 'fzf'
+
+# brew 'pnpm'
+# brew 'yarn'
+# brew 'nvm'
+
+cask '1password-cli'  # 1 Password for devbox
