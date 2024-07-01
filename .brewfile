@@ -3,13 +3,18 @@
 brew 'neovim'
 brew 'lazydocker'     # Full Docker management app
 brew 'lazygit'        # Full Git management app
+brew 'kubernetes-cli' # Kubernetes CLI 
+brew 'k9s'            # Kubernetes interactive UI
 brew 'ripgrep'        # Searching within files (better grep)
+# brew 'tree-sitter'    # Syntax highlighting for neovim
 brew 'fish'
 brew 'fisher'
 brew 'fzf'
 
 # brew 'pnpm'
-# brew 'yarn'
-# brew 'nvm'
+brew 'yarn'
+brew 'nodenv'
 
 cask '1password-cli'  # 1 Password for devbox
+cask 'iterm2'         # Terminal
+cask 'docker'         # Docker
