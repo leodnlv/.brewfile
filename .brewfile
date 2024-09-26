@@ -10,6 +10,7 @@ brew 'ripgrep'        # Searching within files (better grep)
 brew 'fish'
 brew 'fisher'
 brew 'fzf'
+brew 'zoxide'
 
 # brew 'pnpm'
 brew 'yarn'
