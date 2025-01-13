@@ -11,11 +11,14 @@ brew 'fish'
 brew 'fisher'
 brew 'fzf'
 brew 'zoxide'
+brew 'jq'
+brew 'postgresql@14'
+brew 'tmux'
 
 # brew 'pnpm'
 brew 'yarn'
-brew 'nodenv'
+brew 'nvm'
 
-cask '1password-cli'  # 1 Password for devbox
-cask 'iterm2'         # Terminal
-cask 'docker'         # Docker
+cask 'warp'
+cask 'docker'
+cask 'tableplus'
