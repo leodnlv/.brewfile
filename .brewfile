@@ -13,7 +13,7 @@ brew 'fzf'
 brew 'zoxide'
 brew 'jq'
 brew 'postgresql'
-# brew 'tmux'
+brew 'zellij'
 brew 'bat'
 
 # brew 'pnpm'
