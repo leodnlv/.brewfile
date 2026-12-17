@@ -12,7 +12,7 @@ brew 'fisher'
 brew 'fzf'
 brew 'zoxide'
 brew 'jq'
-brew 'postgresql'
+brew 'postgresql@14'
 brew 'zellij'
 brew 'bat'
 
