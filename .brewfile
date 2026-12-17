@@ -1,10 +1,16 @@
 # cask_args appdir: '~/Applications', require_sha: true
 
+tap 'oven-sh/bun'
+tap 'raine/workmux'
+tap 'raine/draftmux'
+
 brew 'neovim'
 brew 'lazydocker'     # Full Docker management app
 brew 'lazygit'        # Full Git management app
 brew 'kubernetes-cli' # Kubernetes CLI 
 brew 'k9s'            # Kubernetes interactive UI
+brew 'kubectx'        # Switch k8s contexts/namespaces
+brew 'helm'
 brew 'ripgrep'        # Searching within files (better grep)
 # brew 'tree-sitter'    # Syntax highlighting for neovim
 brew 'fish'
@@ -15,6 +21,18 @@ brew 'jq'
 brew 'postgresql@14'
 brew 'zellij'
 brew 'bat'
+brew 'gh'             # GitHub CLI
+brew 'glab'           # GitLab CLI
+brew 'just'           # Task runner
+brew 'tmux'
+brew 'yazi'           # Terminal file manager
+brew 'tree-sitter-cli'
+brew 'raine/workmux/workmux'
+
+brew 'go'
+brew 'rust'
+brew 'python@3.14'
+brew 'oven-sh/bun/bun'
 
 # brew 'pnpm'
 brew 'yarn'
@@ -24,3 +42,4 @@ brew 'nvm'
 cask 'docker'
 cask 'tableplus'
 cask 'ghostty'
+cask 'draftmux'
